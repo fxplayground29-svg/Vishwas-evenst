@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4A0E17" />
+  <meta name="description" content="Vishwas Events Ujjain crafts royal weddings and unforgettable celebrations. Wedding planning, mandap decor, destination weddings and event management in Ujjain." />
+  <title>Vishwas Events Ujjain | Crafting Royal Weddings</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: '#4A0E17',
+            gold: '#D4AF37',
+            ivory: '#FAF6F0',
+            charcoal: '#1F1F1F',
+            mutedgold: '#B99545'
+          },
+          fontFamily: {
+            royal: ['Cinzel', 'serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
+          },
+          boxShadow: {
+            luxe: '0 24px 70px rgba(31, 20, 15, .12)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <style>
+    :root { --maroon:#4A0E17; --gold:#D4AF37; --ivory:#FAF6F0; --charcoal:#1F1F1F; }
+    html { scroll-behavior:smooth; scroll-padding-top:88px; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--ivory); color:var(--charcoal); }
+    .font-royal { font-family:'Cinzel',serif; }
+    .gold-line { width:58px; height:2px; background:var(--gold); }
+    .glass-nav { background:rgba(250,246,240,.88); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border-bottom:1px solid rgba(212,175,55,.18); }
+    .hero-overlay { background:linear-gradient(90deg,rgba(22,9,11,.84) 0%,rgba(35,12,16,.62) 48%,rgba(25,10,12,.22) 100%); }
+    .section-kicker { letter-spacing:.24em; text-transform:uppercase; color:#A78335; font-size:.68rem; font-weight:800; }
+    .btn-gold { background:var(--gold); color:#2a1710; transition:all .25s ease; }
+    .btn-gold:hover { background:#e5c45a; transform:translateY(-2px); box-shadow:0 12px 28px rgba(212,175,55,.24); }
+    .btn-outline { border:1px solid rgba(212,175,55,.8); color:white; transition:all .25s ease; }
+    .btn-outline:hover { background:var(--gold); color:#2a1710; }
+    .service-card { transition:transform .35s ease, box-shadow .35s ease; }
+    .service-card:hover { transform:translateY(-8px); box-shadow:0 22px 55px rgba(74,14,23,.12); }
+    .service-icon { background:rgba(212,175,55,.13); color:var(--maroon); }
+    .gallery-card img { transition:transform .65s cubic-bezier(.2,.7,.2,1); }
+    .gallery-card:hover img { transform:scale(1.07); }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s ease,transform .7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .package-featured { border:1px solid var(--gold); box-shadow:0 24px 70px rgba(74,14,23,.13); transform:translateY(-8px); }
+    .whatsapp-pulse { animation:pulse 2.2s infinite; }
+    @keyframes pulse { 0% { box-shadow:0 0 0 0 rgba(37,211,102,.48); } 70% { box-shadow:0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow:0 0 0 0 rgba(37,211,102,0); } }
+    .modal-backdrop { background:rgba(15,8,9,.88); }
+    .toast { opacity:0; transform:translateY(12px); pointer-events:none; transition:all .3s ease; }
+    .toast.show { opacity:1; transform:translateY(0); }
+    input,select,textarea { outline:none; }
+    input:focus,select:focus,textarea:focus { border-color:var(--gold)!important; box-shadow:0 0 0 3px rgba(212,175,55,.13); }
+    @media(max-width:767px) { .hero-overlay { background:linear-gradient(90deg,rgba(22,9,11,.82),rgba(35,12,16,.58)); } .package-featured { transform:none; } }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; } .reveal { opacity:1; transform:none; } }
+  </style>
+</head>
+
+<body class="overflow-x-hidden">
+  <!-- Navigation -->
+  <header class="glass-nav fixed inset-x-0 top-0 z-50">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3" aria-label="Vishwas Events home">
+        <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gold/70 text-maroon">
+          <i class="fa-solid fa-crown text-lg"></i>
+        </span>
+        <span class="leading-tight">
+          <span class="block font-royal text-[15px] font-bold tracking-[.13em] text-maroon sm:text-lg">VISHWAS EVENTS</span>
+          <span class="block text-[9px] font-bold tracking-[.22em] text-[#9A7837]">UJJAIN · EST. 2014</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-7 text-[11px] font-bold uppercase tracking-[.12em] text-charcoal/75 lg:flex">
+        <a class="hover:text-maroon" href="#home">Home</a>
+        <a class="hover:text-maroon" href="#about">About</a>
+        <a class="hover:text-maroon" href="#services">Services</a>
+        <a class="hover:text-maroon" href="#gallery">Gallery</a>
+        <a class="hover:text-maroon" href="#packages">Packages</a>
+        <a class="hover:text-maroon" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="btn-gold hidden rounded-full px-5 py-3 text-[10px] font-extrabold uppercase tracking-[.1em] sm:inline-flex">Book Consultation <i class="fa-solid fa-arrow-right ml-2"></i></a>
+      <button id="menuBtn" class="rounded-lg p-2 text-maroon lg:hidden" aria-label="Open navigation menu" aria-expanded="false"><i class="fa-solid fa-bars text-xl"></i></button>
+    </nav>
+    <div id="mobileMenu" class="hidden border-t border-gold/20 bg-ivory px-5 pb-5 pt-2 lg:hidden">
+      <div class="grid grid-cols-2 gap-1 text-sm font-semibold">
+        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#home">Home</a><a class="rounded-lg px-3 py-3 hover:bg-white" href="#about">About</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#services">Services</a><a class="rounded-lg px-3 py-3 hover:bg-white" href="#gallery">Gallery</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#packages">Packages</a><a class="rounded-lg px-3 py-3 hover:bg-white" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="btn-gold mt-3 block rounded-full px-5 py-3 text-center text-xs font-extrabold uppercase tracking-wider">Book Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative flex min-h-[760px] items-center bg-charcoal pt-24 md:min-h-[790px]">
+      <img class="absolute inset-0 h-full w-full object-cover" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88" alt="Elegant wedding celebration with warm decorative lighting" fetchpriority="high" />
+      <div class="hero-overlay absolute inset-0"></div>
+      <div class="relative mx-auto w-full max-w-7xl px-5 py-24 lg:px-8">
+        <div class="max-w-3xl reveal visible">
+          <div class="mb-8 inline-flex items-center gap-3 rounded-full border border-gold/40 bg-black/25 px-4 py-2 text-xs text-white backdrop-blur-sm">
+            <span class="text-gold"><i class="fa-solid fa-star"></i> 4.9/5</span>
+            <span class="h-4 w-px bg-white/30"></span><span>210+ Happy Families in Ujjain</span>
+          </div>
+          <p class="section-kicker mb-5 text-gold">The art of celebrating beautifully</p>
+          <h1 class="font-royal text-4xl font-medium leading-[1.18] text-white sm:text-5xl md:text-6xl lg:text-7xl">Crafting Royal Weddings &amp; <span class="text-gold">Unforgettable</span> Celebrations</h1>
+          <p class="mt-7 max-w-xl text-sm leading-7 text-white/80 sm:text-base sm:leading-8">From the first celebration to the final farewell, we bring your vision to life with thoughtful planning, exquisite decor and seamless hospitality in Ujjain.</p>
+          <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+            <a href="#contact" class="btn-gold inline-flex items-center justify-center rounded-full px-7 py-4 text-xs font-extrabold uppercase tracking-[.1em]">Get Free Wedding Quote <i class="fa-solid fa-arrow-right ml-3"></i></a>
+            <a href="https://wa.me/916260865833?text=Hello%20Vishwas%20Events%2C%20I%27d%20like%20to%20discuss%20my%20event." target="_blank" rel="noopener" class="btn-outline inline-flex items-center justify-center rounded-full px-7 py-4 text-xs font-extrabold uppercase tracking-[.1em]"><i class="fa-brands fa-whatsapp mr-2 text-base"></i> Chat on WhatsApp</a>
+          </div>
+          <div class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-3 text-[10px] font-bold uppercase tracking-[.15em] text-white/65">
+            <span><i class="fa-solid fa-check mr-2 text-gold"></i>10+ Years Experience</span>
+            <span><i class="fa-solid fa-check mr-2 text-gold"></i>Personalised Celebrations</span>
+            <span><i class="fa-solid fa-check mr-2 text-gold"></i>Ujjain &amp; Beyond</span>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 right-0 hidden w-1/3 border-l border-t border-gold/30 bg-maroon/90 px-8 py-6 text-white backdrop-blur md:block">
+        <p class="font-royal text-sm tracking-widest text-gold">A celebration, your way.</p>
+        <p class="mt-1 text-xs text-white/70">Every detail considered. Every moment remembered.</p>
+      </div>
+    </section>
+
+    <!-- Trust bar -->
+    <section class="relative z-10 mx-auto -mt-1 max-w-7xl px-5 lg:px-8">
+      <div class="grid grid-cols-2 overflow-hidden rounded-2xl bg-white shadow-luxe md:grid-cols-4">
+        <div class="border-b border-r border-[#eee5d9] p-6 text-center md:border-b-0"><p class="font-royal text-3xl font-semibold text-maroon">210+</p><p class="mt-2 text-[10px] font-bold uppercase tracking-wider text-charcoal/55">5-Star Google Reviews</p></div>
+        <div class="border-b border-[#eee5d9] p-6 text-center md:border-b-0 md:border-r"><p class="font-royal text-3xl font-semibold text-maroon">350+</p><p class="mt-2 text-[10px] font-bold uppercase tracking-wider text-charcoal/55">Grand Weddings Executed</p></div>
+        <div class="border-r border-[#eee5d9] p-6 text-center"><p class="font-royal text-3xl font-semibold text-maroon">100%</p><p class="mt-2 text-[10px] font-bold uppercase tracking-wider text-charcoal/55">Customized Themes</p></div>
+        <div class="p-6 text-center"><p class="font-royal text-2xl font-semibold text-maroon">360°</p><p class="mt-2 text-[10px] font-bold uppercase tracking-wider text-charcoal/55">End-to-End Management</p></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 lg:grid-cols-2 lg:px-8 lg:py-32">
+      <div class="relative reveal">
+        <div class="grid grid-cols-2 gap-4">
+          <img class="mt-12 h-64 w-full rounded-t-full object-cover shadow-luxe sm:h-80" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85" alt="Grand wedding venue with elegant floral arrangements" loading="lazy" />
+          <img class="h-64 w-full rounded-b-full object-cover shadow-luxe sm:h-80" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" alt="Beautifully styled wedding table and reception decor" loading="lazy" />
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 rounded-xl border border-gold/40 bg-maroon px-6 py-4 text-center text-white shadow-xl">
+          <p class="font-royal text-2xl text-gold">10+</p><p class="text-[9px] font-bold uppercase tracking-[.2em]">Years of creating joy</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="section-kicker">A trusted name in celebrations</p>
+        <div class="gold-line my-5"></div>
+        <h2 class="font-royal text-3xl leading-snug text-maroon sm:text-4xl">Your Story Deserves a <span class="italic text-[#A78335]">Remarkable</span> Celebration</h2>
+        <p class="mt-6 text-sm leading-8 text-charcoal/65">At Vishwas Events Ujjain, we believe the most beautiful celebrations are the ones that feel personal. Our team brings creative design, careful coordination and warm hospitality together to make your special occasions effortless and memorable.</p>
+        <p class="mt-4 text-sm leading-8 text-charcoal/65">Whether you imagine a timeless royal mandap, a vibrant haldi afternoon or a grand multi-day wedding, we shape every element around your family, traditions and vision.</p>
+        <div class="mt-8 grid grid-cols-2 gap-5">
+          <div class="flex gap-3"><i class="fa-solid fa-gem mt-1 text-gold"></i><div><p class="text-sm font-bold text-maroon">Thoughtful Design</p><p class="mt-1 text-xs leading-5 text-charcoal/55">Details that feel uniquely yours.</p></div></div>
+          <div class="flex gap-3"><i class="fa-solid fa-hands-holding-circle mt-1 text-gold"></i><div><p class="text-sm font-bold text-maroon">Seamless Planning</p><p class="mt-1 text-xs leading-5 text-charcoal/55">One team, every important detail.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-white py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto mb-14 max-w-2xl text-center reveal"><p class="section-kicker">What we do</p><div class="gold-line mx-auto my-5"></div><h2 class="font-royal text-3xl text-maroon sm:text-4xl">Exceptional Events, <span class="italic text-[#A78335]">Beautifully Managed</span></h2><p class="mt-5 text-sm leading-7 text-charcoal/60">A complete suite of event services, thoughtfully brought together under one roof.</p></div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-calendar-check"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Complete Wedding Planning &amp; Coordination</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">From timelines and vendor coordination to on-ground execution, enjoy a celebration that flows beautifully.</p></article>
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-fan"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Royal Stage &amp; Floral Mandap Decor</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">Statement stages, graceful mandaps, floral artistry and atmospheric lighting designed around your vision.</p></article>
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-music"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Haldi, Mehendi &amp; Sangeet Theme Setup</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">Joyful colour stories, photo moments, stage styling and lively spaces for every pre-wedding function.</p></article>
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-hotel"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Destination &amp; Resort Weddings</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">Venue coordination, guest movement and celebration planning for weddings beyond your hometown.</p></article>
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-utensils"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Luxury Catering &amp; Guest Hospitality</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">Considered menu planning and attentive guest experiences that make everyone feel welcome.</p></article>
+          <article class="service-card rounded-2xl border border-[#eee7dc] bg-ivory p-7 reveal"><div class="service-icon flex h-12 w-12 items-center justify-center rounded-xl text-xl"><i class="fa-solid fa-champagne-glasses"></i></div><h3 class="mt-6 font-royal text-lg text-maroon">Corporate Events &amp; Grand Receptions</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">Polished corporate gatherings, milestone celebrations and receptions with a distinctive sense of occasion.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end reveal"><div><p class="section-kicker">The celebration gallery</p><div class="gold-line my-5"></div><h2 class="font-royal text-3xl text-maroon sm:text-4xl">Moments Made <span class="italic text-[#A78335]">Magnificent</span></h2></div><p class="max-w-md text-sm leading-7 text-charcoal/60">A glimpse into the colours, details and atmospheres that make every celebration unforgettable.</p></div>
+        <div class="grid auto-rows-[190px] grid-cols-2 gap-3 sm:auto-rows-[230px] sm:gap-5 lg:grid-cols-3">
+          <button class="gallery-card group relative col-span-2 row-span-2 overflow-hidden rounded-2xl text-left sm:col-span-1" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=90" data-caption="Royal Wedding Celebration"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Royal wedding celebration decor" loading="lazy" /><span class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></span><span class="absolute bottom-5 left-5 text-white"><span class="block text-[9px] font-bold uppercase tracking-[.2em] text-gold">Royal Mandap</span><span class="mt-1 block font-royal text-lg">A Royal Beginning</span></span><span class="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur"><i class="fa-solid fa-expand"></i></span></button>
+          <button class="gallery-card group relative overflow-hidden rounded-2xl text-left" data-full="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1800&q=90" data-caption="Elegant Reception Styling"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" alt="Elegant reception tables and floral styling" loading="lazy" /><span class="absolute inset-0 bg-gradient-to-t from-black/65 to-transparent"></span><span class="absolute bottom-4 left-4 text-white"><span class="block text-[9px] font-bold uppercase tracking-widest text-gold">Reception Stage</span><span class="font-royal">Golden Evening</span></span></button>
+          <button class="gallery-card group relative overflow-hidden rounded-2xl text-left" data-full="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=90" data-caption="Floral Wedding Decor"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85" alt="Floral wedding venue styling" loading="lazy" /><span class="absolute inset-0 bg-gradient-to-t from-black/65 to-transparent"></span><span class="absolute bottom-4 left-4 text-white"><span class="block text-[9px] font-bold uppercase tracking-widest text-gold">Royal Mandap</span><span class="font-royal">Floral Grandeur</span></span></button>
+          <button class="gallery-card group relative overflow-hidden rounded-2xl text-left" data-full="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1800&q=90" data-caption="Festive Celebration Details"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85" alt="Festive celebration details and decor" loading="lazy" /><span class="absolute inset-0 bg-gradient-to-t from-black/65 to-transparent"></span><span class="absolute bottom-4 left-4 text-white"><span class="block text-[9px] font-bold uppercase tracking-widest text-gold">Haldi Decor</span><span class="font-royal">A Splash of Joy</span></span></button>
+          <button class="gallery-card group relative overflow-hidden rounded-2xl text-left" data-full="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1800&q=90" data-caption="Sangeet Night Celebration"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85" alt="Warm lights at a festive evening celebration" loading="lazy" /><span class="absolute inset-0 bg-gradient-to-t from-black/65 to-transparent"></span><span class="absolute bottom-4 left-4 text-white"><span class="block text-[9px] font-bold uppercase tracking-widest text-gold">Sangeet Night</span><span class="font-royal">Celebrate Together</span></span></button>
+        </div>
+        <p class="mt-5 text-center text-[10px] text-charcoal/45">Gallery imagery is illustrative. Replace with photographs of your actual events before publishing.</p>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="bg-[#F1EAE0] py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto mb-16 max-w-2xl text-center reveal"><p class="section-kicker">Celebration collections</p><div class="gold-line mx-auto my-5"></div><h2 class="font-royal text-3xl text-maroon sm:text-4xl">A Thoughtful Package for <span class="italic text-[#A78335]">Every Occasion</span></h2><p class="mt-5 text-sm leading-7 text-charcoal/60">Every celebration is different. Tell us what you have in mind and we will tailor the details to your event.</p></div>
+        <div class="grid items-stretch gap-6 lg:grid-cols-3">
+          <article class="flex flex-col rounded-2xl border border-[#e6dccc] bg-white p-8 reveal"><p class="section-kicker">The intimate celebration</p><h3 class="mt-4 font-royal text-2xl text-maroon">Silver Celebration</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">For intimate functions, joyful pre-wedding events and beautifully styled family gatherings.</p><div class="my-7 h-px bg-[#eee5d9]"></div><p class="text-xs font-bold uppercase tracking-widest text-maroon">Designed for</p><ul class="mt-4 flex-1 space-y-3 text-sm text-charcoal/65"><li><i class="fa-solid fa-check mr-2 text-gold"></i>Haldi &amp; Mehendi styling</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Intimate decor concepts</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Function-day coordination</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Personalised design consultation</li></ul><a class="mt-8 inline-flex items-center justify-center rounded-full border border-maroon px-5 py-3 text-[10px] font-extrabold uppercase tracking-widest text-maroon transition hover:bg-maroon hover:text-white" href="https://wa.me/916260865833?text=Hello%20Vishwas%20Events%2C%20I%27m%20interested%20in%20the%20Silver%20Celebration%20package." target="_blank" rel="noopener">Enquire on WhatsApp <i class="fa-brands fa-whatsapp ml-2"></i></a></article>
+          <article class="package-featured relative flex flex-col rounded-2xl bg-maroon p-8 text-white reveal"><span class="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gold px-5 py-2 text-[9px] font-extrabold uppercase tracking-[.18em] text-maroon">Most Popular</span><p class="mt-2 text-[10px] font-bold uppercase tracking-[.2em] text-gold">The signature experience</p><h3 class="mt-4 font-royal text-2xl">Royal Heritage</h3><p class="mt-3 text-sm leading-7 text-white/65">A cohesive wedding experience with thoughtful decor, planning and coordination across your key celebrations.</p><div class="my-7 h-px bg-white/15"></div><p class="text-xs font-bold uppercase tracking-widest text-gold">Designed for</p><ul class="mt-4 flex-1 space-y-3 text-sm text-white/75"><li><i class="fa-solid fa-check mr-2 text-gold"></i>Complete wedding decor concept</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Royal stage &amp; mandap styling</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Planning &amp; event coordination</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Vendor &amp; timeline coordination</li></ul><a class="btn-gold mt-8 inline-flex items-center justify-center rounded-full px-5 py-3 text-[10px] font-extrabold uppercase tracking-widest" href="https://wa.me/916260865833?text=Hello%20Vishwas%20Events%2C%20I%27m%20interested%20in%20the%20Royal%20Heritage%20package." target="_blank" rel="noopener">Enquire on WhatsApp <i class="fa-brands fa-whatsapp ml-2"></i></a></article>
+          <article class="flex flex-col rounded-2xl border border-[#e6dccc] bg-white p-8 reveal"><p class="section-kicker">The grand experience</p><h3 class="mt-4 font-royal text-2xl text-maroon">Grand Maharaja</h3><p class="mt-3 text-sm leading-7 text-charcoal/60">A premium multi-day celebration with destination planning and attentive guest hospitality.</p><div class="my-7 h-px bg-[#eee5d9]"></div><p class="text-xs font-bold uppercase tracking-widest text-maroon">Designed for</p><ul class="mt-4 flex-1 space-y-3 text-sm text-charcoal/65"><li><i class="fa-solid fa-check mr-2 text-gold"></i>Multi-day event management</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Destination &amp; resort coordination</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Guest hospitality planning</li><li><i class="fa-solid fa-check mr-2 text-gold"></i>Premium customised experiences</li></ul><a class="mt-8 inline-flex items-center justify-center rounded-full border border-maroon px-5 py-3 text-[10px] font-extrabold uppercase tracking-widest text-maroon transition hover:bg-maroon hover:text-white" href="https://wa.me/916260865833?text=Hello%20Vishwas%20Events%2C%20I%27m%20interested%20in%20the%20Grand%20Maharaja%20package." target="_blank" rel="noopener">Enquire on WhatsApp <i class="fa-brands fa-whatsapp ml-2"></i></a></article>
+        </div>
+        <p class="mt-8 text-center text-xs text-charcoal/50">Packages are customised after understanding your date, venue, guest count and requirements.</p>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-white py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto mb-14 max-w-2xl text-center reveal"><p class="section-kicker">Words that matter</p><div class="gold-line mx-auto my-5"></div><h2 class="font-royal text-3xl text-maroon sm:text-4xl">Celebrations Remembered, <span class="italic text-[#A78335]">Stories Shared</span></h2><div class="mt-4 flex justify-center gap-1 text-gold"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span class="ml-2 text-xs font-bold text-charcoal/60">4.9/5 Google rating</span></div></div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="rounded-2xl border border-[#eee7dc] bg-ivory p-8 reveal"><div class="mb-5 text-gold">★★★★★</div><p class="font-royal text-lg leading-8 text-maroon">“The team understood the look we wanted and helped bring all the little details together. Our family could truly enjoy the day.”</p><div class="mt-7 border-t border-[#e8dfd3] pt-5"><p class="text-sm font-bold text-charcoal">Ujjain Family</p><p class="mt-1 text-[10px] uppercase tracking-widest text-charcoal/45">Wedding celebration</p></div></article>
+          <article class="rounded-2xl border border-[#eee7dc] bg-ivory p-8 reveal"><div class="mb-5 text-gold">★★★★★</div><p class="font-royal text-lg leading-8 text-maroon">“The decor looked beautiful and the coordination made the functions feel smooth. We appreciated the attention given to our preferences.”</p><div class="mt-7 border-t border-[#e8dfd3] pt-5"><p class="text-sm font-bold text-charcoal">Ujjain Family</p><p class="mt-1 text-[10px] uppercase tracking-widest text-charcoal/45">Engagement &amp; wedding</p></div></article>
+          <article class="rounded-2xl border border-[#eee7dc] bg-ivory p-8 reveal"><div class="mb-5 text-gold">★★★★★</div><p class="font-royal text-lg leading-8 text-maroon">“From the welcome arrangements to the reception setup, the experience felt personal. Our guests had a wonderful time.”</p><div class="mt-7 border-t border-[#e8dfd3] pt-5"><p class="text-sm font-bold text-charcoal">Ujjain Family</p><p class="mt-1 text-[10px] uppercase tracking-widest text-charcoal/45">Reception celebration</p></div></article>
+        </div>
+        <p class="mt-6 text-center text-[10px] leading-5 text-charcoal/45">The testimonial text above is illustrative sample copy, not verified customer quotations. Replace it with approved client reviews before publishing.</p>
+      </div>
+    </section>
+
+    <!-- Contact / quote -->
+    <section id="contact" class="relative overflow-hidden bg-maroon py-24 text-white lg:py-28">
+      <div class="absolute -right-40 -top-40 h-96 w-96 rounded-full border border-gold/15"></div><div class="absolute -right-24 -top-24 h-64 w-64 rounded-full border border-gold/15"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mb-14 max-w-2xl reveal"><p class="section-kicker text-gold">Let's make it unforgettable</p><div class="gold-line my-5"></div><h2 class="font-royal text-3xl leading-snug sm:text-4xl">Your Celebration Begins With <span class="italic text-gold">A Conversation</span></h2><p class="mt-5 text-sm leading-7 text-white/65">Share a few details about your event. Our team will connect with you on WhatsApp to discuss availability and the next steps.</p></div>
+        <div class="grid gap-12 lg:grid-cols-[1.15fr_.85fr]">
+          <form id="quoteForm" class="rounded-2xl bg-white p-6 text-charcoal shadow-2xl sm:p-9 reveal" novalidate>
+            <div class="mb-7"><p class="font-royal text-2xl text-maroon">Request Your Event Quote</p><p class="mt-2 text-xs text-charcoal/50">Complete the form and continue directly to WhatsApp.</p></div>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <label class="block"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Full Name *</span><input required name="name" type="text" autocomplete="name" maxlength="80" placeholder="Your full name" class="w-full rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm" /></label>
+              <label class="block"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Phone Number *</span><input required name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="+91 98765 43210" class="w-full rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm" /></label>
+              <label class="block"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Event Date *</span><input required name="date" type="date" class="w-full rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm" /></label>
+              <label class="block"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Event Type *</span><select required name="event" class="w-full rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm"><option value="">Select event type</option><option>Wedding</option><option>Engagement</option><option>Haldi-Mehendi</option><option>Reception</option><option>Corporate</option></select></label>
+              <label class="block sm:col-span-2"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Estimated Guest Count *</span><select required name="guests" class="w-full rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm"><option value="">Select guest count</option><option>Below 100</option><option>100–250</option><option>250–500</option><option>500–1000</option><option>1000+</option><option>Not decided yet</option></select></label>
+              <label class="block sm:col-span-2"><span class="mb-2 block text-[10px] font-extrabold uppercase tracking-widest text-charcoal/65">Your Message</span><textarea name="message" rows="4" maxlength="1000" placeholder="Tell us about your venue, vision or special requirements..." class="w-full resize-y rounded-lg border border-[#e7dfd4] bg-ivory px-4 py-3 text-sm"></textarea></label>
+            </div>
+            <p id="formError" class="mt-4 hidden text-xs font-semibold text-red-700" role="alert"></p>
+            <button type="submit" class="btn-gold mt-6 flex w-full items-center justify-center rounded-full px-6 py-4 text-xs font-extrabold uppercase tracking-[.12em]">Send Enquiry on WhatsApp <i class="fa-brands fa-whatsapp ml-3 text-base"></i></button>
+            <p class="mt-4 text-center text-[10px] leading-5 text-charcoal/45">Your details will be placed into a WhatsApp message. No information is stored on this website.</p>
+          </form>
+          <aside class="reveal">
+            <div class="mb-9"><p class="text-[10px] font-extrabold uppercase tracking-[.22em] text-gold">Get in touch</p><h3 class="mt-3 font-royal text-2xl">Let's plan something extraordinary.</h3></div>
+            <div class="space-y-7">
+              <div class="flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 text-gold"><i class="fa-solid fa-location-dot"></i></span><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Visit us</p><p class="mt-2 text-sm leading-7 text-white/75">Nanakheda, Ujjain,<br />Madhya Pradesh 456010, India</p><a class="mt-2 inline-block text-xs text-gold underline underline-offset-4" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nanakheda%2C+Ujjain%2C+Madhya+Pradesh+456010">Get directions</a></div></div>
+              <div class="flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 text-gold"><i class="fa-solid fa-phone"></i></span><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Call / WhatsApp</p><a href="tel:+916260865833" class="mt-2 block text-lg font-semibold text-white">+91 62608 65833</a><a href="https://wa.me/916260865833" target="_blank" rel="noopener" class="mt-1 inline-block text-xs text-white/60 hover:text-gold">Message us on WhatsApp</a></div></div>
+              <div class="flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 text-gold"><i class="fa-regular fa-clock"></i></span><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Working hours</p><p class="mt-2 text-sm leading-7 text-white/75">Monday – Sunday<br />By appointment / prior consultation</p><p class="mt-1 text-[10px] text-white/45">Please call or WhatsApp to confirm availability.</p></div></div>
+            </div>
+            <div class="mt-12 border-t border-white/15 pt-7"><p class="text-[10px] font-bold uppercase tracking-[.18em] text-gold">Why families choose us</p><div class="mt-5 flex flex-wrap gap-3 text-[10px] font-semibold text-white/65"><span class="rounded-full border border-white/20 px-4 py-2">10+ Years Experience</span><span class="rounded-full border border-white/20 px-4 py-2">4.9★ Google Rated</span><span class="rounded-full border border-white/20 px-4 py-2">Ujjain, MP</span></div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#26080E] py-10 text-white">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-5 text-center md:flex-row md:text-left lg:px-8">
+      <a href="#home" class="flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-full border border-gold/60 text-gold"><i class="fa-solid fa-crown"></i></span><span><span class="block font-royal text-sm font-bold tracking-widest">VISHWAS EVENTS</span><span class="text-[9px] tracking-[.2em] text-gold">UJJAIN</span></span></a>
+      <p class="text-xs text-white/45">Crafting Royal Weddings &amp; Unforgettable Celebrations in Ujjain.</p>
+      <div class="flex gap-4 text-white/60"><a href="https://wa.me/916260865833" aria-label="WhatsApp" target="_blank" rel="noopener" class="hover:text-gold"><i class="fa-brands fa-whatsapp text-lg"></i></a><a href="tel:+916260865833" aria-label="Call Vishwas Events" class="hover:text-gold"><i class="fa-solid fa-phone text-base"></i></a></div>
+    </div>
+    <div class="mx-auto mt-8 max-w-7xl border-t border-white/10 px-5 pt-6 text-center text-[10px] text-white/35 lg:px-8">© <span id="year"></span> Vishwas Events Ujjain. All rights reserved.</div>
+  </footer>
+
+  <!-- Gallery lightbox -->
+  <div id="lightbox" class="modal-backdrop fixed inset-0 z-[80] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Gallery image preview">
+    <button id="closeLightbox" class="absolute right-5 top-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-2xl text-white hover:bg-white/25" aria-label="Close image preview">&times;</button>
+    <figure class="max-h-[88vh] max-w-5xl"><img id="lightboxImage" src="" alt="" class="max-h-[78vh] max-w-full rounded-xl object-contain shadow-2xl" /><figcaption id="lightboxCaption" class="mt-4 text-center font-royal text-sm tracking-widest text-white"></figcaption></figure>
+  </div>
+
+  <div id="toast" class="toast fixed bottom-6 left-1/2 z-[90] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 rounded-xl bg-[#1F1F1F] px-5 py-4 text-center text-sm font-semibold text-white shadow-2xl" role="status" aria-live="polite">Your enquiry is ready. Opening WhatsApp…</div>
+  <a href="https://wa.me/916260865833?text=Hello%20Vishwas%20Events%2C%20I%27d%20like%20to%20enquire%20about%20event%20planning." target="_blank" rel="noopener" aria-label="Chat with Vishwas Events on WhatsApp" class="whatsapp-pulse fixed bottom-6 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-3xl text-white shadow-xl transition hover:scale-110"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      menuBtn.innerHTML = isOpen ? '<i class="fa-solid fa-bars text-xl"></i>' : '<i class="fa-solid fa-xmark text-xl"></i>';
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+    }));
+
+    // Scroll reveal animation
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => revealObserver.observe(el));
+
+    // Gallery preview modal
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const closeLightbox = () => {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      lightboxImage.src = '';
+      document.body.style.overflow = '';
+    };
+    document.querySelectorAll('.gallery-card').forEach(card => card.addEventListener('click', () => {
+      lightboxImage.src = card.dataset.full;
+      lightboxImage.alt = card.dataset.caption || 'Wedding event gallery image';
+      lightboxCaption.textContent = card.dataset.caption || '';
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('closeLightbox').focus();
+    }));
+    document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox(); });
+
+    // Quote form -> WhatsApp
+    const form = document.getElementById('quoteForm');
+    const formError = document.getElementById('formError');
+    const toast = document.getElementById('toast');
+    const phoneDigits = value => value.replace(/\D/g, '');
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      formError.classList.add('hidden');
+      const data = new FormData(form);
+      const name = String(data.get('name') || '').trim();
+      const phone = String(data.get('phone') || '').trim();
+      const date = String(data.get('date') || '').trim();
+      const eventType = String(data.get('event') || '').trim();
+      const guests = String(data.get('guests') || '').trim();
+      const message = String(data.get('message') || '').trim();
+
+      if (!name || !phone || !date || !eventType || !guests) {
+        formError.textContent = 'Please complete all required fields marked with an asterisk.';
+        formError.classList.remove('hidden');
+        return;
+      }
+      const digits = phoneDigits(phone);
+      if (digits.length < 10 || digits.length > 15) {
+        formError.textContent = 'Please enter a valid phone number, including country code if required.';
+        formError.classList.remove('hidden');
+        return;
+      }
+      const selectedDate = new Date(date + 'T00:00:00');
+      const formattedDate = Number.isNaN(selectedDate.getTime())
+        ? date
+        : selectedDate.toLocaleDateString('en-IN', { day:'2-digit', month:'long', year:'numeric' });
+
+      const lines = [
+        'Hello Vishwas Events Ujjain, I would like to enquire about my event.',
+        '',
+        '*Event Enquiry*',
+        '*Name:* ' + name,
+        '*Phone:* ' + phone,
+        '*Event Date:* ' + formattedDate,
+        '*Event Type:* ' + eventType,
+        '*Estimated Guests:* ' + guests,
+        '*Message:* ' + (message || 'Not provided'),
+        '',
+        'Please share availability and the next steps. Thank you.'
+      ];
+      const whatsappUrl = 'https://wa.me/916260865833?text=' + encodeURIComponent(lines.join('\n'));
+      toast.classList.add('show');
+      // Open synchronously from the submit gesture to reduce popup-blocking risk.
+      const whatsappWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      if (!whatsappWindow) window.location.href = whatsappUrl;
+      window.setTimeout(() => toast.classList.remove('show'), 4500);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Avoid selecting dates in the past.
+    const dateInput = form.querySelector('input[name="date"]');
+    const localToday = new Date();
+    const localDate = new Date(localToday.getTime() - localToday.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    dateInput.min = localDate;
+  </script>
+</body>
+</html>
